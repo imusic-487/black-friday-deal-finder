@@ -1,7 +1,8 @@
 # TrueDeal Radar — Real Black Friday Deals, Checked Nov 27, 2026
 
-[![rank](https://make.fun/badge/black-friday-deal-finder-01/imusic-487/black-friday-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![reward](https://make.fun/badge/black-friday-deal-finder-01/imusic-487/black-friday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/imusic-487/black-friday-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/imusic-487/black-friday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 A static deal-finder site for Black Friday 2026 (Nov 27 – Cyber Monday Nov 30) with **24 real deals** the builder found and checked on **Nov 27, 2026, 08:15 UTC**. Each deal shows the product, its store, a link to the product at that store, the sale price, the usual price, the discount, when the price was checked, and the source that quoted it — plus an honest verdict on whether it is really a deal.
 
